@@ -13,10 +13,7 @@ def init():
             password=os.getenv("ORA_CR_PASSWORD"),
         )
         cur = conn.cursor()
-        # shopid = cur.callfunc("sh.get_shopid", int, [DOMAIN])
     except Exception as err:
-        # logging.critical(f"Shop:ATB. Error connect to DB. {err}")
-        # exit()
         raise err
-    return conn, cur #, shopid
+    return conn, cur
 

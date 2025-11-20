@@ -1,9 +1,7 @@
 from .connection import init
-from .queries import get_shopid, select, insert, update, delete
+from .queries import get_shopid, select, insert, update, delete, save_records
 
-# __all__ = ["init", "conn", "cur",
-#            "select", "insert", "update", "delete", "get_shopid"] 
-__all__ = ["init", "get_shopid", "conn", "cur"] 
+conn, cur = init()
 
-# conn, cur = init()
+__all__ = ["init", "conn", "cur", "save_records", "get_shopid"]
 
